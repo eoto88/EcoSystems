@@ -11,8 +11,17 @@ Arduino code: https://github.com/eoto88/Arduino-EcoSystem
 
 ![Live page of an instance: status switches and gauges for each group of sensors](docs/screenshots/live.png)
 
-## This project is in development and the code here is not complete yet!
-For more infos, come visit later or simply write me!
+## About
+
+Personal project: a monitoring system for an aquaponics setup. An Arduino
+collects sensor data, which is stored through a PHP REST API with a MySQL
+database and displayed in a web dashboard with charts.
+
+**Stack:** PHP, MySQL, JavaScript, Arduino · REST API · cron jobs for
+backups and daily checks
+
+> This is an older personal project, kept here as an example of my work.
+> It is no longer actively maintained.
 
 ## Demo with Docker
 ```
