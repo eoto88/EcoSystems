@@ -13,7 +13,7 @@ Arduino code: https://github.com/eoto88/Arduino-EcoSystem
 
 ## About
 
-Personal project: a monitoring system for an aquaponics setup. An Arduino
+Personal project (2014-2017): a monitoring system for an aquaponics setup. An Arduino
 collects sensor data, which is stored through a PHP REST API with a MySQL
 database and displayed in a web dashboard with charts.
 
