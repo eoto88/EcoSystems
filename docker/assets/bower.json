@@ -1,0 +1,29 @@
+{
+  "name": "ecosystems-docker",
+  "private": true,
+  "description": "Pinned front-end dependencies (versions of early 2017) for the Docker setup. jquery.populate is gone from GitHub: see populate-shim.js.",
+  "dependencies": {
+    "selectize": "0.12.4",
+    "fontawesome-iconpicker": "1.2.2",
+    "components-font-awesome": "4.7.0",
+    "weather-icons": "2.0.10",
+    "bootstrap": "3.3.7",
+    "bootstrap3-dialog": "1.35.3",
+    "eonasdan-bootstrap-datetimepicker": "4.17.44",
+    "justgage-toorshia": "1.2.9",
+    "salvattore": "1.0.9",
+    "handlebars": "4.0.5",
+    "jquery": "3.1.1",
+    "bootstrap-touchspin": "3.1.2",
+    "moment": "2.17.1",
+    "jquery-migrate": "3.0.0",
+    "bootstrap-colorpicker": "2.4.0",
+    "chart.js": "2.4.0",
+    "firebase": "3.6.7"
+  },
+  "resolutions": {
+    "jquery": "3.1.1",
+    "moment": "2.17.1",
+    "bootstrap": "3.3.7"
+  }
+}

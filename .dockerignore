@@ -1,0 +1,14 @@
+.git
+.idea
+.vscode
+.claude
+node_modules
+bower_components
+build
+docker/db
+application/cache/*
+application/logs/*
+application/config/*.php
+!application/config/*.template.php
+assets/js/config.js
+assets/css/main.css

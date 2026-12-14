@@ -7,8 +7,23 @@ http://en.wikipedia.org/wiki/Ecosystem
 
 Arduino code: https://github.com/eoto88/Arduino-EcoSystem
 
+![EcoSystems dashboard: instances with their status switches, logs and to-dos](docs/screenshots/dashboard.png)
+
+![Live page of an instance: status switches and gauges for each group of sensors](docs/screenshots/live.png)
+
 ## This project is in development and the code here is not complete yet!
 For more infos, come visit later or simply write me!
+
+## Demo with Docker
+```
+docker compose up --build -d
+```
+Then open http://localhost:8080 and log in with **demo / demo**.
+
+* `docker/db/01-schema.sql`: the database schema, rebuilt from the models (`project_files/ecosystems.sql` is out of date).
+* `docker/db/02-seed.sql`: 4 demo instances with 7 days of readings, logs and to-dos. A MariaDB event adds a reading every minute, so the heartbeats stay green.
+* Readings are stored in local time and compared with the browser's clock: set `TZ` if you are not on `America/Montreal` (`TZ=Europe/Paris docker compose up -d`).
+* To start over with fresh data: `docker compose down -v && docker compose up --build -d`.
 
 ## Installation
 1. Create directory application/cache and it must be writable.
